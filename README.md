@@ -98,7 +98,7 @@ clientflow-crm/
 
 **Angel Recoder**
 - GitHub: [@AngelRecoder](https://github.com/AngelRecoder)
-- LinkedIn: [Tu perfil de LinkedIn]
+- LinkedIn: [https://www.linkedin.com/in/angel-recoder-5262b7193/]
 
 ## 📄 Licencia
 
